@@ -1,0 +1,2 @@
+## Motor Control (void run_blower_control())
+The motor control logic will look at all the internal state flags to determine if the motor should be turned off or on. The function used the following flags master_error, master_stop, master_blower_off, master_blower_on.  If the motor state needs to be changed a separate function is called to perform the operation (void do_motor_control(bool toState);).  This function contains the logic to send out an IR blast or set a relay to activate the motor.
