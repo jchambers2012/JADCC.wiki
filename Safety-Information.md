@@ -8,3 +8,6 @@
 Make sure you understand the risk of connection a control system that can remotely control your blower system or other motors.  This system does not contain any hardware interlocks or watchdog system.  Make sure to contact an electrician when working with high voltage.  
 
 **YOU ARE RESPONSIBLE** for your own safety and the proper operation of **YOUR** SYSTEM.  **YOU** are responsible to make sure the system is set up and meets any and all safety standards, electrical code and any and all codes of your local jurisdiction.
+
+# Maintenance
+When performing any maintenance on the system; make sure to isolate the controller from the dust collection system and/or motor(s).  It should be common practice to perform a “Lockout/Tagout” of both the motor's power and the controllers high voltage plugs, panels and/or breakers.  This will prevent any accidental starting of the motor or electrocution if working on the controller.
