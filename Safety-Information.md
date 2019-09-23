@@ -11,3 +11,12 @@ Make sure you understand the risk of connection a control system that can remote
 
 # Maintenance
 When performing any maintenance on the system; make sure to isolate the controller from the dust collection system and/or motor(s).  It should be common practice to perform a “Lockout/Tagout” of both the motor's power and the controllers high voltage plugs, panels and/or breakers.  This will prevent any accidental starting of the motor and/or electrocution while working on the controller, dust collector or motor.
+
+This includes but not limited to:
+* Adding a new sensor board
+* Removing a sensor board
+* Emptying the dust collector
+* Replacing parts on the dust collector
+* Expanding dust collector tubing
+* Removing sections of the dust collector
+* Servicing equipment that uses the system
