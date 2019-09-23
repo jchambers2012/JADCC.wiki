@@ -1,7 +1,7 @@
 Welcome to the JADCC wiki!
 
 ### :warning: WARNING BEFORE PROCEEDING :warning: 
-**YOU CAN BE ELECTROCUTED OR CAUSE BODLY HARM IF YOU DON'T KNOW WHAT YOU ARE DOING!**
+**YOU CAN BE ELECTROCUTED OR CAUSE BODILY HARM TO YOURSELF OR SOMEONE ELSE IF YOU DON'T KNOW WHAT YOU ARE DOING!**
 
 Make sure you understand the risk of connection a control system that can remotely control your blower system or other motors.  This system does not contain any hardware interlocks or watchdog system.  Also make sure to contact an electrician when working with high voltage.  
 
