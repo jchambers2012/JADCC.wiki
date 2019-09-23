@@ -6,7 +6,7 @@ The Master Stop flag is used in the event the motor must be stopped and not rest
 The Master Blower On flag will be set to true if any sensor requests that the motor needs to be turned on.
 ## bool master_blower_off = false;
 ### The flag overrides the Blower ON flag.
-The Master Blower Off flag will be set if any sensor requests the motor to be turned off.  This flag is used for sensors that are used for an interlocked such as the dust collector door is opened or wast bin is missing from under the collector.  
+The Master Blower Off flag will be set if any sensor requests the motor to be turned off.  This flag is used for sensors that are used for an interlocked such as the dust collector door being opened or wast bin is missing from under the collector.
 ## bool master_error = false;
 The Master Error flag will be set if the system detects any logic or hardware error.  A system reset is needed to clear this flag.
 ## bool master_f1_on = false;
