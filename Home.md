@@ -7,6 +7,6 @@ Make sure you understand the risk of connection a control system that can remote
 
 **YOU ARE RESPONSIBLE** for your own safety and the proper operation of **YOUR** SYSTEM.  **YOU** are responsible to make sure the system is set up and meets any and all safety standards, electrical code and any and all codes of your local jurisdiction.
 
-See Safety page for more information [here](https://github.com/jchambers2012/JADCC/wiki/Safety-Information)
+See Safety WiFI page for more information [here](https://github.com/jchambers2012/JADCC/wiki/Safety-Information)
 
 
