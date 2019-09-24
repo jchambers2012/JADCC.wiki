@@ -3,7 +3,7 @@
 
 **I and this project, the developer(s), do not take any responsibility for and we are not liable for any damage caused through use this system, be it indirect, special, incidental or consequential damages (including but not limited to damages for loss of business/home, loss of profits, interruption or the like and/or loss of life).**
 
-**All work produced by developers is provided “AS IS”. Developers make no warranties, express or implied, and hereby disclaims all implied warranties, including any warranty of merchantability and warranty of fitness for a particular purpose.**
+**All work produced by developers is provided “AS IS”. Developers make no warranties, express or implied, and hereby disclaims all implied warranties, including any warranty of merchantability and warranty of fitness for a particular purpose.  Developers are working as hobbyist.  It should never be assumed that they are trained or knowledgeable to give safety or electric advice.**
 
 Make sure you understand the risk of connection a control system that can remotely control your blower system or other motors.  This system does not contain any hardware interlocks or watchdog system.  Make sure to contact an electrician when working with high voltage.  
 
