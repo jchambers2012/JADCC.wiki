@@ -10,7 +10,7 @@ Make sure you understand the risk of connection a control system that can remote
 **YOU ARE RESPONSIBLE** for your own safety and the proper operation of **YOUR** SYSTEM.  **YOU** are responsible to make sure the system is set up and meets any and all safety standards, electrical code and any and all codes of your local jurisdiction.
 
 ## Lack of Interlocking and Fail-Safe Operations
-**The firmware and hardware does not contain any fail-safe systems or interlocks.**  It should never be used as part of a live safety system or control system where human lives depend on its operation.  This control board should not be used as or in an emergency stop system.  Your dust collection system motor must contain its own emergency stop and isolation system to both safely power it off and perform maintenance.
+**The firmware and hardware does not contain any fail-safe systems or interlocks.**  It should never be used as part of a life safety system or control system where human lives depend on its safe or continual operation.  This control board should not be used as or in an emergency stop system.  Your dust collection system motor must contain its own emergency stop and isolation system to both safely power it off and perform maintenance.
 
 ### Firmware Hardware Checks
 The firmware will perform basic checks on its self and external components to try and operate as best it can.  Bypassing any of these check or redundant internal flags is not advised.
